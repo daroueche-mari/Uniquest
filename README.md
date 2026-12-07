@@ -23,4 +23,5 @@ A 2D top-down turn-based RPG made on **Unity** in C#.
 * **Interface :** Unity UI / TextMeshPro
 
 ## Installation et Launch
-
+- Download the zip folder in the section release
+- How to play ? Just double clic on the file "Uniquest Game" or clic right on the file "Uniquest Game" and select "Open"
