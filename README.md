@@ -1,6 +1,8 @@
 # Uniquest
 Project Uniquest on Unity
 
+Made by Daroueche Mari & Yannis Sandoval
+
 A 2D top-down turn-based RPG made on **Unity** in C#.
 
 ## Features
